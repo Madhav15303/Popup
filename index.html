@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pop-up</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <button class="btn" onclick="openPopup()">Show Confirmation</button>
+
+    <div class="popup" id="popup">
+      <button class="close-btn" onclick="closePopup()">&times;</button>
+      <h2>Success!</h2>
+      <p>Your action was completed successfully.</p>
+    </div>
+
+    <script>
+      function openPopup() {
+        document.getElementById("popup").classList.add("show");
+      }
+
+      function closePopup() {
+        document.getElementById("popup").classList.remove("show");
+      }
+    </script>
+  </body>
+</html>
